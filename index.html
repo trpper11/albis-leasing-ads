@@ -116,11 +116,50 @@ footer a{display:block;margin-bottom:9px;color:#a9a9bd}
 footer a:hover{color:var(--lime)}
 .fbtm{border-top:1px solid #2b2b38;padding-top:20px;font-size:12.5px;color:#76768a}
 
+/* benefits */
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px}
+.bcard .bi{width:48px;height:48px;border-radius:14px;background:var(--lavender);color:var(--indigo);display:grid;place-items:center;font-size:21px;margin-bottom:16px}
+.bcard h3{font-size:19px;margin-bottom:6px}
+.bcard p{color:var(--muted);font-size:15px}
+
+/* compare table */
+.ctable{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;font-size:16px}
+.ctable th,.ctable td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--line)}
+.ctable thead th{font-family:var(--head);font-size:15px}
+.ctable thead th:nth-child(2){background:var(--indigo);color:#fff}
+.ctable td:nth-child(2){background:var(--lavender);font-weight:600}
+.ctable td:nth-child(3){color:var(--muted)}
+.ctable tr:last-child td{border-bottom:0}
+.ctable .yes{color:var(--indigo);font-weight:700}
+
+/* branchen */
+.branchen{display:flex;flex-wrap:wrap;gap:12px}
+.branche{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:12px 20px;display:flex;gap:10px;align-items:center;font-weight:500;font-size:15px}
+.branche i{color:var(--indigo)}
+
+/* leasingarten */
+.arten{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.acard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px}
+.acard h3{font-size:21px;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.acard h3 i{color:var(--indigo)}
+.acard p{color:var(--muted);font-size:15px}
+
+/* faq */
+.faq{max-width:780px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:4px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-family:var(--head);font-weight:600;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{color:var(--indigo);transition:.2s;flex:none}
+.faq details[open] summary i{transform:rotate(45deg)}
+.faq details p{color:var(--muted);font-size:15px;padding:0 0 20px}
+
 @media(max-width:900px){
   .menu{display:none}
   .bento{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2;grid-row:auto}.tile.big h1{font-size:38px}
   .sgrid{grid-template-columns:1fr}.s1,.s2,.s3,.s4,.s5,.s6{grid-column:span 1}
-  .cgrid,.fgrid{grid-template-columns:1fr}.h2{font-size:30px}
+  .cgrid,.fgrid,.benefits,.arten{grid-template-columns:1fr}.h2{font-size:30px}
+  .ctable{font-size:14px}.ctable th,.ctable td{padding:13px 14px}
 }
 </style>
 </head>
@@ -130,8 +169,9 @@ footer a:hover{color:var(--lime)}
   <a class="brand" href="/"><span class="mk">AL</span> Albis Leasing</a>
   <nav class="menu">
     <a href="#leistungen">Leistungen</a>
-    <a href="#ablauf">Ablauf</a>
-    <a href="#konditionen">Konditionen</a>
+    <a href="#vorteile">Vorteile</a>
+    <a href="#branchen">Branchen</a>
+    <a href="#faq">FAQ</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
   <a class="btn" href="#kontakt"><i class="fa-solid fa-bolt"></i> Anfrage starten</a>
@@ -182,6 +222,57 @@ footer a:hover{color:var(--lime)}
   </div>
 </div></section>
 
+<!-- vorteile -->
+<section id="vorteile"><div class="wrap">
+  <span class="kicker">Warum Leasing</span>
+  <h2 class="h2">Sechs Gründe, zu leasen statt zu kaufen</h2>
+  <p class="intro">Finanzierungsleasing verschafft Ihrem Unternehmen Spielraum – finanziell, bilanziell und strategisch.</p>
+  <div class="benefits">
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-droplet"></i></div><h3>Liquidität bleibt frei</h3><p>Sie binden kein Eigenkapital und halten Ihre Kreditlinie bei der Hausbank offen.</p></div>
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-scale-balanced"></i></div><h3>Bilanzneutral</h3><p>Das Leasingobjekt erscheint nicht in Ihrer Bilanz – Ihre Eigenkapitalquote bleibt stabil.</p></div>
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-calendar-day"></i></div><h3>Planungssicherheit</h3><p>Feste monatliche Raten über die gesamte Laufzeit – kalkulierbar bis auf den Cent.</p></div>
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-receipt"></i></div><h3>Steuerlich absetzbar</h3><p>Leasingraten sind in der Regel als Betriebsausgabe voll abzugsfähig.</p></div>
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-arrows-up-down"></i></div><h3>Flexibel</h3><p>Laufzeiten, Sonderzahlungen und Restwerte passen wir an Ihren Cashflow an.</p></div>
+    <div class="bcard"><div class="bi"><i class="fa-solid fa-microchip"></i></div><h3>Immer aktuell</h3><p>Tauschen Sie Fahrzeuge und Technik am Laufzeitende gegen die neueste Generation.</p></div>
+  </div>
+</div></section>
+
+<!-- vergleich -->
+<section style="padding-top:0"><div class="wrap">
+  <span class="kicker">Leasing vs. Kauf</span>
+  <h2 class="h2">Der direkte Vergleich</h2>
+  <table class="ctable">
+    <thead><tr><th>Kriterium</th><th>Leasing mit Albis</th><th>Kauf aus Eigenmitteln</th></tr></thead>
+    <tbody>
+      <tr><td>Liquidität</td><td><span class="yes">bleibt frei</span></td><td>sofort gebunden</td></tr>
+      <tr><td>Auswirkung auf die Bilanz</td><td><span class="yes">bilanzneutral</span></td><td>aktivierungspflichtig</td></tr>
+      <tr><td>Monatliche Belastung</td><td><span class="yes">fest &amp; planbar</span></td><td>Einmalbetrag</td></tr>
+      <tr><td>Steuerliche Behandlung</td><td><span class="yes">Raten als Betriebsausgabe</span></td><td>Abschreibung über Jahre</td></tr>
+      <tr><td>Technik-Aktualität</td><td><span class="yes">am Laufzeitende erneuerbar</span></td><td>Veralterung trägt der Käufer</td></tr>
+      <tr><td>Entscheidung</td><td><span class="yes">in 48 Stunden</span></td><td>—</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<!-- branchen -->
+<section id="branchen"><div class="wrap">
+  <span class="kicker">Für wen wir leasen</span>
+  <h2 class="h2">Branchen, die wir verstehen</h2>
+  <p class="intro">Vom Handwerksbetrieb bis zum Industrieunternehmen – wir kennen die Investitionszyklen Ihrer Branche.</p>
+  <div class="branchen">
+    <span class="branche"><i class="fa-solid fa-helmet-safety"></i> Handwerk</span>
+    <span class="branche"><i class="fa-solid fa-industry"></i> Produktion &amp; Industrie</span>
+    <span class="branche"><i class="fa-solid fa-truck-fast"></i> Logistik &amp; Transport</span>
+    <span class="branche"><i class="fa-solid fa-laptop-code"></i> IT &amp; Software</span>
+    <span class="branche"><i class="fa-solid fa-stethoscope"></i> Gesundheit &amp; Praxen</span>
+    <span class="branche"><i class="fa-solid fa-store"></i> Handel &amp; E-Commerce</span>
+    <span class="branche"><i class="fa-solid fa-trowel-bricks"></i> Bau &amp; Ausbau</span>
+    <span class="branche"><i class="fa-solid fa-utensils"></i> Gastronomie &amp; Hotellerie</span>
+    <span class="branche"><i class="fa-solid fa-seedling"></i> Land- &amp; Forstwirtschaft</span>
+    <span class="branche"><i class="fa-solid fa-print"></i> Druck &amp; Medien</span>
+  </div>
+</div></section>
+
 <!-- ablauf -->
 <section id="ablauf"><div class="wrap">
   <span class="kicker">So einfach geht's</span>
@@ -202,6 +293,34 @@ footer a:hover{color:var(--lime)}
   <div class="cond">
     <p><b>Repräsentatives Leasingbeispiel:</b> Objektwert 80.000 €, Laufzeit 60 Monate, ohne Sonderzahlung, 60 monatliche Leasingraten à <b>1.485 €</b>, <b>effektiver Jahreszins 4,39 %</b>, Gesamtbetrag 89.100 €.</p>
     <p style="margin-top:12px">Konditionen bonitäts- und objektabhängig. Unverbindliche Information, kein verbindliches Angebot. Albis Leasing erbringt Finanzierungsleasing gemäß § 1 Abs. 1a Satz 2 Nr. 10 KWG.</p>
+  </div>
+</div></section>
+
+<!-- leasingarten -->
+<section id="arten"><div class="wrap">
+  <span class="kicker">Leasingarten</span>
+  <h2 class="h2">Welches Modell passt zu Ihnen?</h2>
+  <p class="intro">Wir strukturieren das Modell, das zu Ihrer Investition und Ihrer Steuerstrategie passt.</p>
+  <div class="arten">
+    <div class="acard"><h3><i class="fa-solid fa-circle-check"></i> Vollamortisation</h3><p>Die Leasingraten decken die gesamten Anschaffungskosten über die Grundmietzeit ab. Ideal für Objekte, die Sie über die volle Nutzungsdauer einsetzen.</p></div>
+    <div class="acard"><h3><i class="fa-solid fa-circle-half-stroke"></i> Teilamortisation</h3><p>Niedrigere Raten dank kalkuliertem Restwert am Laufzeitende. Ideal für werthaltige Objekte wie Fahrzeuge und Maschinen.</p></div>
+    <div class="acard"><h3><i class="fa-solid fa-handshake-angle"></i> Mietkauf</h3><p>Sie leasen mit klarer Kaufoption und werden am Ende der Laufzeit Eigentümer des Objekts.</p></div>
+    <div class="acard"><h3><i class="fa-solid fa-arrows-rotate"></i> Sale-and-lease-back</h3><p>Verkaufen Sie ein vorhandenes Objekt an uns und nutzen es als Leasingnehmer weiter – Liquidität sofort frei.</p></div>
+  </div>
+</div></section>
+
+<!-- faq -->
+<section id="faq"><div class="wrap">
+  <span class="kicker">Häufige Fragen</span>
+  <h2 class="h2">Gut zu wissen</h2>
+  <div class="faq">
+    <details><summary>Wie schnell erhalte ich eine Entscheidung? <i class="fa-solid fa-plus"></i></summary><p>Nach Ihrer Anfrage melden wir uns mit einer Erstindikation innerhalb von 48 Stunden. Das finale Angebot folgt nach Prüfung der Unterlagen.</p></details>
+    <details><summary>Welche Objekte kann ich leasen? <i class="fa-solid fa-plus"></i></summary><p>Fahrzeuge und Fuhrparks, Maschinen und Anlagen, IT und Equipment sowie Nutzfahrzeuge. Auch Sale-and-lease-back bestehender Objekte ist möglich.</p></details>
+    <details><summary>Brauche ich eine Anzahlung? <i class="fa-solid fa-plus"></i></summary><p>Nein. Wir strukturieren Leasing auch ohne Sonderzahlung. Eine Anzahlung senkt lediglich die monatliche Rate – sie ist optional.</p></details>
+    <details><summary>Bis zu welchem Objektwert leasen Sie? <i class="fa-solid fa-plus"></i></summary><p>Wir begleiten Vorhaben bis zu einem Objektwert von rund 500.000 €. Für größere Volumina sprechen Sie uns gerne direkt an.</p></details>
+    <details><summary>Wirkt sich die Anfrage auf meinen SCHUFA-Score aus? <i class="fa-solid fa-plus"></i></summary><p>Nein. Die unverbindliche Konditionsanfrage ist SCHUFA-neutral und beeinflusst Ihren Score nicht.</p></details>
+    <details><summary>Ist Albis Leasing reguliert? <i class="fa-solid fa-plus"></i></summary><p>Ja. Wir sind als Finanzdienstleistungsinstitut für das Finanzierungsleasing gemäß § 1 Abs. 1a Satz 2 Nr. 10 KWG zugelassen und stehen seit 2008 unter Aufsicht der BaFin.</p></details>
+    <details><summary>Welche Laufzeiten sind möglich? <i class="fa-solid fa-plus"></i></summary><p>Üblich sind 24 bis 72 Monate, abhängig von Objekt und Nutzungsdauer. Wir passen die Laufzeit an Ihren Cashflow an.</p></details>
   </div>
 </div></section>
 

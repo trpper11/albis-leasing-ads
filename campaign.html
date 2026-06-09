@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Albis Leasing — Campaign Build (object-themed)</title>
+<title>Albis Leasing — Campaign Build (2 ad groups)</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{ --bg:#f3f3fb; --paper:#fff; --ink:#15151f; --indigo:#4338ca; --indigo-d:#3730a3; --lime:#c9f24e; --lav:#ecebfa; --mut:#6a6a7d; --line:#e5e4f1; }
@@ -15,7 +15,6 @@
   .sub{color:var(--mut);margin:0 0 18px}
   .card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:14px 0}
   .tag{display:inline-block;font-family:'Sora',sans-serif;font-size:13px;font-weight:700;padding:5px 14px;border-radius:30px;margin-bottom:12px;background:var(--lav);color:var(--indigo)}
-  .tag.d{background:var(--ink);color:#fff}
   .tag.l{background:var(--lime);color:#33400f}
   pre{background:#fafaff;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font:14.5px/1.7 ui-monospace,Menlo,Consolas,monospace;color:#2a2a3a;margin:0;white-space:pre-wrap}
   .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
@@ -28,26 +27,22 @@
   .note{color:var(--mut);font-size:14px;margin-top:8px}
   .map{font:15px/1.9 ui-monospace,Menlo,Consolas,monospace;color:#3a3a4d}
   .map b{color:var(--ink)}
-  code{background:#fafaff;border:1px solid var(--line);padding:2px 7px;border-radius:6px;color:#7a3df0;font-size:14px}
 </style>
 </head>
 <body>
   <h1>Albis Leasing — Campaign Build</h1>
-  <p class="sub">1 Campaign · <b>object-themed ad groups</b> + a broad discovery group · Finanzierungsleasing · Final URL https://albis-leasing.com.de/</p>
+  <p class="sub">1 Campaign · <b>2 ad groups</b> · Finanzierungsleasing · Final URL https://albis-leasing.com.de/</p>
 
   <div class="ok">
-    <b>New structure this time:</b> one ad group per leasing object (tighter keyword→ad match = higher CTR &amp; Quality Score) plus one broad <em>Discovery</em> group for cheap early traffic. Tap <b>Copy</b> → paste into Google Ads.
+    <b>Structure:</b> one tight ad group of phrase/exact buyer terms, one ad group of broad long-tail / low-CPC terms for cheap early traffic. Tap <b>Copy</b> → paste into Google Ads.
   </div>
 
-  <h2>Structure</h2>
+  <h2>Structure &amp; settings</h2>
   <div class="card">
     <p class="map">
 <b>Campaign:</b> DE | Search | Albis Leasing<br>
-├─ AG1 · Fahrzeug-Leasing<br>
-├─ AG2 · Maschinen-Leasing<br>
-├─ AG3 · IT-Leasing<br>
-├─ AG4 · Nutzfahrzeug-Leasing<br>
-└─ AG5 · Discovery (broad, low-CPC)
+├─ AG1 · Leasing — Exact/Phrase <span style="color:#6a6a7d">(buyers)</span><br>
+└─ AG2 · Leasing — Broad/Long-tail <span style="color:#6a6a7d">(cheap traffic)</span>
     </p>
     <div class="row"><span class="note">copy into the campaign</span><button onclick="cp(this,'set')">Copy settings</button></div>
 <pre id="set">Type:        Search
@@ -60,22 +55,33 @@ Final URL:   https://albis-leasing.com.de/</pre>
   </div>
 
   <!-- AG1 -->
-  <h2>AG1 · Fahrzeug-Leasing</h2>
+  <h2>AG1 · Leasing — Exact / Phrase <span style="font-size:14px;color:var(--mut)">— the buyers</span></h2>
   <div class="card">
-    <span class="tag">Keywords · phrase</span>
-    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k1')">Copy</button></div>
-<pre id="k1">"firmenwagen leasing"
-"auto leasing gewerbe"
-"gewerbe auto leasing"
-"pkw leasing gewerbe"
-"dienstwagen leasing"
-"fuhrpark leasing"</pre>
+    <span class="tag">17 keywords · phrase + exact</span>
+    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k1')">Copy keywords</button></div>
+<pre id="k1">"finanzierungsleasing"
+[finanzierungsleasing]
+"leasing für unternehmen"
+"gewerbe leasing"
+"firmenleasing"
+"firmenwagen leasing"
+"fuhrpark leasing"
+"maschinen leasing"
+"anlagen leasing"
+"it leasing"
+"hardware leasing"
+"nutzfahrzeug leasing"
+"transporter leasing"
+"lkw leasing"
+"baumaschinen leasing"
+"sale and lease back"
+"mietkauf gewerbe"</pre>
     <h3>Headlines (15 · ≤30)</h3>
     <div class="row"><span class="note">RSA</span><button onclick="cp(this,'h1')">Copy headlines</button></div>
-<pre id="h1">Firmenwagen-Leasing
-Fuhrpark-Leasing
+<pre id="h1">Finanzierungsleasing
 Albis Leasing
-Dienstwagen leasen
+Leasing für Unternehmen
+Maschinen, IT &amp; Fuhrpark
 Zusage in 48 Stunden
 BaFin-lizenziert
 Bilanzschonend leasen
@@ -89,34 +95,42 @@ Seit 2008 am Markt
 Jetzt Angebot sichern</pre>
     <h3>Descriptions (4 · ≤90)</h3>
     <div class="row"><span class="note">RSA</span><button onclick="cp(this,'d1')">Copy descriptions</button></div>
-<pre id="d1">Firmenwagen, Dienstwagen &amp; Fuhrpark bilanzschonend leasen. Zusage in 48 Stunden.
+<pre id="d1">Finanzierungsleasing für Ihr Unternehmen – bilanzschonend, planbar, fair.
+Fahrzeuge, Maschinen, IT &amp; Anlagen leasen. Zusage in 48 Stunden.
 Albis Leasing – BaFin-lizenziert seit 2008. Auch ohne Anzahlung. Jetzt anfragen.
-Für Gewerbe, Mittelstand &amp; Selbstständige. Faire, transparente Raten.
-Kostenlos &amp; unverbindlich anfragen. Persönlich aus Hamburg.</pre>
+Für Gewerbe, Mittelstand &amp; Selbstständige. Kostenlos &amp; unverbindlich anfragen.</pre>
   </div>
 
   <!-- AG2 -->
-  <h2>AG2 · Maschinen-Leasing</h2>
+  <h2>AG2 · Leasing — Broad / Long-tail <span style="font-size:14px;color:var(--mut)">— cheap traffic</span></h2>
   <div class="card">
-    <span class="tag">Keywords · phrase</span>
-    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k2')">Copy</button></div>
-<pre id="k2">"maschinen leasing"
-"anlagen leasing"
-"maschinenfinanzierung leasing"
-"produktionsmaschinen leasing"
-"baumaschinen leasing"</pre>
+    <span class="tag l">13 keywords · broad match</span>
+    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k2')">Copy keywords</button></div>
+<pre id="k2">leasing für firmen
+leasing ohne anzahlung gewerbe
+leasing für selbstständige
+leasing für handwerker
+leasing mittelstand
+betriebsausstattung leasen
+geschäftsausstattung finanzieren
+maschine leasen statt kaufen
+investition leasen
+anlagen leasen
+fuhrpark leasen
+finanzierungsleasing gewerbe
+leasing rechner gewerbe</pre>
     <h3>Headlines (15 · ≤30)</h3>
     <div class="row"><span class="note">RSA</span><button onclick="cp(this,'h2')">Copy headlines</button></div>
-<pre id="h2">Maschinen-Leasing
-Anlagen-Leasing
+<pre id="h2">Leasing für Unternehmen
 Albis Leasing
-Maschinen bilanzneutral
+Finanzierungsleasing
+Leasen statt kaufen
 Zusage in 48 Stunden
 BaFin-lizenziert
-Liquidität schonen
-Bis 500.000 € Objektwert
+Bilanzschonend leasen
 Auch ohne Anzahlung
-Für Produktion &amp; Bau
+Bis 500.000 € Objektwert
+Für Gewerbe &amp; Mittelstand
 Regional aus Hamburg
 Kostenlos anfragen
 Faire, transparente Raten
@@ -124,122 +138,10 @@ Seit 2008 am Markt
 Jetzt Angebot sichern</pre>
     <h3>Descriptions (4 · ≤90)</h3>
     <div class="row"><span class="note">RSA</span><button onclick="cp(this,'d2')">Copy descriptions</button></div>
-<pre id="d2">Produktions- &amp; Baumaschinen leasen, ohne Kapital zu binden. Zusage in 48 Stunden.
-Albis Leasing – BaFin-lizenziert seit 2008. Bilanzschonend. Jetzt anfragen.
-Für Gewerbe &amp; Mittelstand. Faire, transparente Raten. Kostenlos anfragen.
-Persönlich aus Hamburg. Auch ohne Anzahlung möglich.</pre>
-  </div>
-
-  <!-- AG3 -->
-  <h2>AG3 · IT-Leasing</h2>
-  <div class="card">
-    <span class="tag">Keywords · phrase</span>
-    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k3')">Copy</button></div>
-<pre id="k3">"it leasing"
-"hardware leasing"
-"server leasing"
-"it equipment leasing"
-"computer leasing gewerbe"</pre>
-    <h3>Headlines (15 · ≤30)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'h3')">Copy headlines</button></div>
-<pre id="h3">IT-Leasing
-Hardware-Leasing
-Albis Leasing
-Server &amp; Hardware leasen
-Zusage in 48 Stunden
-BaFin-lizenziert
-Bilanzschonend leasen
-Bis 500.000 € Objektwert
-Immer aktuelle Technik
-Für Gewerbe &amp; Mittelstand
-Regional aus Hamburg
-Kostenlos anfragen
-Planbare Kosten
-Seit 2008 am Markt
-Jetzt Angebot sichern</pre>
-    <h3>Descriptions (4 · ≤90)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'d3')">Copy descriptions</button></div>
-<pre id="d3">Hardware, Server &amp; IT-Equipment bilanzneutral leasen. Zusage in 48 Stunden.
-Albis Leasing – BaFin-lizenziert seit 2008. Planbare Kosten. Jetzt anfragen.
-Immer aktuelle Technik, ohne Kapital zu binden. Faire Raten.
+<pre id="d2">Leasen statt kaufen – Liquidität schonen, Investition stemmen. Zusage in 48 h.
+Albis Leasing – BaFin-lizenziert seit 2008. Auch ohne Anzahlung möglich.
+Für Gewerbe, Mittelstand &amp; Selbstständige. Faire, transparente Raten.
 Kostenlos &amp; unverbindlich anfragen. Persönlich aus Hamburg.</pre>
-  </div>
-
-  <!-- AG4 -->
-  <h2>AG4 · Nutzfahrzeug-Leasing</h2>
-  <div class="card">
-    <span class="tag">Keywords · phrase</span>
-    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k4')">Copy</button></div>
-<pre id="k4">"nutzfahrzeug leasing"
-"transporter leasing"
-"lkw leasing"
-"sprinter leasing"
-"transporter leasing gewerbe"</pre>
-    <h3>Headlines (15 · ≤30)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'h4')">Copy headlines</button></div>
-<pre id="h4">Nutzfahrzeug-Leasing
-Transporter-Leasing
-Albis Leasing
-Lkw &amp; Transporter leasen
-Zusage in 48 Stunden
-BaFin-lizenziert
-Bilanzschonend leasen
-Bis 500.000 € Objektwert
-Für Gewerbe &amp; Handwerk
-Auch ohne Anzahlung
-Regional aus Hamburg
-Kostenlos anfragen
-Faire, transparente Raten
-Seit 2008 am Markt
-Jetzt Angebot sichern</pre>
-    <h3>Descriptions (4 · ≤90)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'d4')">Copy descriptions</button></div>
-<pre id="d4">Transporter, Sprinter &amp; Lkw fürs Gewerbe leasen. Zusage in 48 Stunden.
-Albis Leasing – BaFin-lizenziert seit 2008. Für Handwerk &amp; Gewerbe.
-Bilanzschonend &amp; ohne Anzahlung möglich. Faire Raten. Jetzt anfragen.
-Kostenlos &amp; unverbindlich anfragen. Persönlich aus Hamburg.</pre>
-  </div>
-
-  <!-- AG5 -->
-  <h2>AG5 · Discovery <span style="font-size:14px;color:var(--mut)">— broad, low-CPC</span></h2>
-  <div class="card">
-    <span class="tag l">Keywords · broad match</span>
-    <div class="row"><span class="ttl">Keywords</span><button onclick="cp(this,'k5')">Copy</button></div>
-<pre id="k5">leasing für firmen
-leasing ohne anzahlung gewerbe
-leasing für selbstständige
-leasing für handwerker
-leasing mittelstand
-betriebsausstattung leasen
-maschine leasen statt kaufen
-investition leasen
-mietkauf gewerbe
-fuhrpark leasen
-finanzierungsleasing gewerbe
-leasing rechner gewerbe</pre>
-    <h3>Headlines (15 · ≤30)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'h5')">Copy headlines</button></div>
-<pre id="h5">Finanzierungsleasing
-Albis Leasing
-Leasing für Unternehmen
-Zusage in 48 Stunden
-BaFin-lizenziert
-Bilanzschonend leasen
-Bis 500.000 € Objektwert
-Auch ohne Anzahlung
-Für Gewerbe &amp; Mittelstand
-Maschinen, IT &amp; Fuhrpark
-Regional aus Hamburg
-Kostenlos anfragen
-Faire, transparente Raten
-Seit 2008 am Markt
-Jetzt Angebot sichern</pre>
-    <h3>Descriptions (4 · ≤90)</h3>
-    <div class="row"><span class="note">RSA</span><button onclick="cp(this,'d5')">Copy descriptions</button></div>
-<pre id="d5">Finanzierungsleasing für Ihr Unternehmen – bilanzschonend, planbar, fair.
-Fahrzeuge, Maschinen, IT &amp; Anlagen leasen. Zusage in 48 Stunden.
-Albis Leasing – BaFin-lizenziert seit 2008. Jetzt kostenlos anfragen.
-Für Gewerbe, Mittelstand &amp; Selbstständige. Auch ohne Anzahlung.</pre>
   </div>
 
   <!-- ASSETS -->
@@ -267,7 +169,7 @@ Mietkauf</pre>
 Ablauf | In 48 h zur Erstindikation | https://albis-leasing.com.de/#ablauf
 Konditionen | Leasingbeispiel &amp; eff. Zins | https://albis-leasing.com.de/#konditionen
 Anfrage | Kostenlos &amp; unverbindlich | https://albis-leasing.com.de/#kontakt</pre>
-    <h3>Negative keywords · Campaign (critical for AG5 broad)</h3>
+    <h3>Negative keywords · Campaign (critical for AG2 broad)</h3>
     <div class="row"><span class="note">shared list</span><button onclick="cp(this,'neg')">Copy negatives</button></div>
 <pre id="neg">privat
 privatleasing
